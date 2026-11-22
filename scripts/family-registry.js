@@ -276,7 +276,7 @@ const FAMILY_REGISTRY = {
         },
 
         cleopatra: {
-            name: "Cleopatra VII Philopator",
+            name: "Cleopatra VII",
             title: "The last Ptolemaic Pharaoh of Egypt",
 	        status: "Deceased",
             gender: "female",
