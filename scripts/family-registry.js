@@ -494,7 +494,7 @@ const FAMILY_REGISTRY = {
 	        residence: "Antonius Estate, Ilva",
             parents: ["iullus", "aemilia"],
             spouses: [],
-	        children: [],
+	        children: ["endo"],
             role: "Quirky brother and artistic savant.",
             portrait: "images/portraits/jaiden.png",
             next: "aurelia",
