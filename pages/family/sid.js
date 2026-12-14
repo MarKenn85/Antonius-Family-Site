@@ -22,3 +22,9 @@ window.sidPage = {
       `
     ]
   };
+
+// I know father sent him away to study and be raised respectably... he was a love child between Father and Prince Rad (Rad never knew).  Sid had regular allowances sent to him from the city, but he never knew from whom.  Finally, about a year before Sid came home at last, Father started visiting him and building a relationship.
+
+// and do not ask how he ended up blonde..... strange genes I guess
+
+// So, unlike his older brother Nero, he is more disciplined and refined because of his upbringing. He wasn't spoiled and allowed to run free like a feral brat.

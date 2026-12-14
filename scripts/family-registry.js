@@ -47,8 +47,9 @@ const FAMILY_REGISTRY = {
         "amun"
         ],
         "Great Grandchildren": [
-        "eben",
+        "endo",
         "kierdyn",
+        "eben",
         "blay",
         "nero",
         "sid",
@@ -154,7 +155,7 @@ const FAMILY_REGISTRY = {
 	        children: [],
 	        role: "Prince of Tyre and scholar of Pheonicia",
             portrait: "images/portraits/amun.png",
-            next: "kierdyn",
+            next: "endo",
             previous: "batresh",
         },
 
@@ -333,6 +334,21 @@ const FAMILY_REGISTRY = {
             portrait: "images/portraits/eben.png",
             next: "blay",
             previous: "kierdyn",
+        },
+
+        endo: {
+            name: "Endovelicus Antonius",
+            title: "Faber Domus Antonii",
+	        status: "Living",
+            gender: "male",
+	        residence: "Antonius Estate, Ilva",
+            parents: ["jaiden"],
+	        spouses: [],
+	        children: [],
+	        role: "Technical arttistic deigner",
+            portrait: "images/portraits/endo.png",
+            next: "kierdyn",
+            previous: "amun",
         },
 
         filipa: {
