@@ -345,7 +345,7 @@ const FAMILY_REGISTRY = {
             parents: ["jaiden"],
 	        spouses: [],
 	        children: [],
-	        role: "Technical arttistic deigner",
+	        role: "Technical artistic designer",
             portrait: "images/portraits/endo.png",
             next: "kierdyn",
             previous: "amun",
